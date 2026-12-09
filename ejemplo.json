@@ -1,0 +1,20 @@
+{
+    "nombre": "HP",
+    "num_empleados": 400,
+    "convenios": [
+        {
+            "fecha_inicio": "2026-12-09",
+            "fecha_fin": "2027-03-03",
+            "alumnos": [
+                {
+                    "nombre": "Francisco",
+                    "apellidos": "Perez Ruiz",
+                    "fecha_nac": "2000-01-01",
+                    "email": "hola@gmail.com",
+                    "nota_final": 7
+                }
+            ],
+            "num_horas": 300
+        }
+    ]
+}
